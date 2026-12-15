@@ -1,0 +1,34 @@
+DRAFT 0.1 — FOR DISCUSSION ONLY — NOT LEGAL ADVICE — DO NOT APPLY TO A RELEASE
+================================================================================
+
+PALIMPSEST DOCUMENT LICENCE (P-Document) — DRAFT 0.1
+Interim identifier: LicenseRef-Palimpsest-Document-0.1-draft
+Standalone draft for documents, prose, and other non-code works. It does not
+incorporate Creative Commons licence terms and is not a CC licence.
+
+1. GRANT. The rights holder grants a worldwide, royalty-free, non-exclusive
+   licence to reproduce, distribute, publicly perform/display, and adapt the
+   document, including commercially, subject to sections 2-5.
+2. ATTRIBUTION AND LINEAGE. Preserve supplied attribution, licence, and
+   Lineage Notices reasonably for the medium; indicate changes; do not claim
+   endorsement or that an adaptation/automated output carries the original
+   documented lineage without basis.
+3. SHARE-ALIKE FOR ADAPTATIONS. If you distribute an adaptation, offer the
+   adaptation under this licence (same or later adopted version) and include
+   its text or a stable reference. Mere aggregation, quotation, linking, or
+   inclusion in a collection does not make the whole collection an adaptation.
+4. AUTOMATED USE NOTICE. When distributing the document or an adaptation as
+   part of a corpus for a Non-Interpretive System, include the Module B1
+   notice. Private reading/research triggers no notice duty.
+5. RIGHTS NOT GRANTED. No trademark/endorsement rights. Moral rights and
+   other non-waivable rights are not waived. Database/sui generis rights,
+   text-and-data-mining reservations, and patent rights require an express
+   decision before adoption; this draft neither grants nor reserves them
+   beyond applicable law.
+6. WARRANTY/LIABILITY. Provided "as is" without warranty to the extent
+   permitted by law; liability is limited to the extent permitted by law.
+7. TERMINATION/CURE. Rights terminate on material breach, with reinstatement
+   if cured within 30 days of notice or if the rights holder expressly
+   reinstates them. Guidance in Addendum Module C alone is not a condition.
+8. FALLBACK. Addendum Module E applies, except there is no base licence:
+   an unenforceable term is severed/read down and the remaining grant stands.

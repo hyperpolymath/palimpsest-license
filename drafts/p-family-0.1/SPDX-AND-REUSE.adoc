@@ -1,0 +1,19 @@
+= SPDX and REUSE Identifiers for P-Family Drafts
+
+None of PMPL, PApache/PAPL, PMIT, PBSD, PAGPL, PGPL3, PLGPL3, or P-Document
+is an SPDX License List identifier. Do not invent short SPDX IDs in headers.
+
+Interim practice for drafts/adoption candidates:
+
+* Use `LicenseRef-Palimpsest-…-0.1-draft` identifiers from the matrix.
+* Put the exact adopted licence text at `LICENSES/<LicenseRef>.txt` in any
+  repository applying it (REUSE convention), with the full base text bundled.
+* For a file under a P-variant, the header is the single LicenseRef for the
+  composite, e.g. `SPDX-License-Identifier: LicenseRef-Palimpsest-MIT-0.1-draft`.
+  Do not write `MIT AND LicenseRef-…` unless dual/additional licensing is
+  genuinely intended and legally reviewed, because `AND` asserts both apply.
+* Keep upstream files under their real SPDX IDs (`MIT`, `Apache-2.0`,
+  `MPL-2.0`, `GPL-3.0-or-later`, etc.).
+* SPDX submission, if pursued later, needs a stable final text, evidence of
+  use, a distinct name/identifier, and acceptance by the SPDX legal team;
+  registration cannot be assumed.

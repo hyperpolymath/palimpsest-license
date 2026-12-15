@@ -1,0 +1,70 @@
+DRAFT 0.1 — FOR DISCUSSION ONLY — NOT LEGAL ADVICE — DO NOT APPLY TO A RELEASE
+================================================================================
+
+PALIMPSEST COMMON ADDENDUM — DRAFT 0.1
+Shared layer for the Palimpsest P-family. Each P-variant states which
+modules bind, which are conditional, and which are guidance only.
+
+1. DEFINITIONS
+"Lineage Notice" means attribution, provenance, cultural-context, or
+community-context information actually supplied with the material by a
+contributor. It does not create duties about undocumented meaning.
+"Provenance Metadata" means supplied author, timestamp, modification,
+signature, and lineage-chain records.
+"Non-Interpretive System" means an automated system, including an AI
+training or summarisation pipeline, that ingests material without retaining
+its Lineage Notices in outputs or accompanying documentation.
+"Distribute" has the meaning given by the applicable base licence
+(conveying, redistribution, public performance, or network interaction,
+as that base provides).
+
+2. MODULE A — BINDING CORE (where the variant adopts it)
+A1 Preserve copyright, licence, attribution, Lineage, and Provenance
+   Notices supplied with the material, in a reasonable manner for the medium.
+A2 Do not falsely claim authorship, origin, endorsement, or that an output
+   carries the documented lineage of the original material.
+A3 If provenance signatures are supplied, do not knowingly strip or falsify
+   them when distributing; format conversion is permitted if the substance
+   and verification information are preserved or the change is documented.
+A4 Signing new contributions (including quantum-safe signatures) is
+   encouraged but optional unless a variant expressly says otherwise.
+
+3. MODULE B — CONDITIONAL NOTICE MODULE
+B1 When distributing material, or a work/corpus substantially derived from
+   it, for use as input to a Non-Interpretive System, include a reasonable
+   notice identifying that use and stating that outputs do not automatically
+   carry the original Lineage Notices.
+B2 Commercial distributors include a short acknowledgement that they have
+   read the Ethical Use Guidelines. This is an acknowledgement of reading,
+   not a promise to comply with every guideline and not a field-of-use ban.
+Module B binds only where the variant says the base permits it. In
+GPL/LGPL/AGPL variants it is guidance/removable to the extent section 7
+of the base so provides.
+
+4. MODULE C — ETHICAL USE GUIDELINES (GUIDANCE)
+Respect documented cultural context; attribute meaningfully; document AI
+training use in model/system documentation; do not present automated output
+as carrying human/community authority it does not have; take particular care
+with Indigenous, diaspora, sacred, protest, and trauma-related material.
+Module C is not a condition of the licence and breach of Module C alone does
+not terminate rights, unless a standalone/composite variant expressly and
+lawfully adopts a specific sentence of it as a term.
+
+5. MODULE D — GOVERNANCE
+The Palimpsest steward may publish clarifications and future versions.
+Steward guidance is non-binding unless the licence version adopted for the
+material expressly incorporates it. No steward approval is required to
+exercise base-licence rights.
+
+6. MODULE E — FALLBACK, SEVERABILITY, NO REDUCTION
+E1 If any Palimpsest term conflicts with the base licence or is held
+   unenforceable or an impermissible further restriction, that term is
+   severed or read down to the minimum extent necessary for the affected
+   material/use; the base licence then governs that point.
+E2 Fallback never reduces rights granted by the base licence and never
+   imposes Palimpsest terms on separate upstream base-licensed material.
+E3 Termination, cure, warranty, liability, patent, and trademark rules are
+   those of the base licence unless a variant expressly states a lawful
+   addition. Breach of guidance alone does not terminate rights.
+E4 No trademark or endorsement rights are granted in "Palimpsest", the base
+   licence names, or contributor names, beyond truthful identification.

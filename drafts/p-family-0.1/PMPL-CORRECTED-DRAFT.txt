@@ -1,0 +1,32 @@
+DRAFT 0.1 — FOR DISCUSSION ONLY — NOT LEGAL ADVICE — DO NOT APPLY TO A RELEASE
+================================================================================
+
+PALIMPSEST-MPL (PMPL) — CORRECTED DRAFT FOR A FUTURE VERSION
+Base licence: Mozilla Public License 2.0 (SPDX: MPL-2.0)
+Interim identifier: LicenseRef-Palimpsest-MPL-2.0-0.1-draft
+This draft does not amend material already offered under PMPL-1.0.
+
+1. BASE. The complete MPL-2.0 text is incorporated. References in earlier
+   PMPL drafting to "PMPL-1.0-or-later" where MPL-2.0 was meant are corrected
+   to MPL-2.0. PMPL is a distinct composite, not MPL-2.0 and not Mozilla-
+   endorsed.
+2. MODULES. Addendum Module A binds for Covered Software files. Module B
+   binds on distribution. Module C is guidance. Optional quantum-safe
+   signing remains optional; supplied signatures are preserved under A3.
+3. FILE-LEVEL SCOPE. MPL file-level copyleft and Larger Work rules apply.
+   Palimpsest terms attach to PMPL files, not automatically to separate
+   files in a Larger Work.
+4. SECONDARY LICENCES. Where MPL-2.0 section 3.3 secondary-licence rights
+   apply and no "Incompatible With Secondary Licenses" notice is attached,
+   a recipient electing a Secondary License for the MPL-covered code takes
+   that code under the Secondary License; Module B/C do not block that
+   election, and Module A applies only to the extent the Secondary License
+   permits specified attribution/legal notices. If that reading is held
+   wrong, Module E fallback applies rather than silently claiming GPL/AGPL
+   compatibility.
+5. EXHIBITS. Ethical Use and Quantum-Safe exhibits are guidance/specification
+   unless a sentence is expressly adopted above. Exhibit A acknowledgement
+   is Module B2 only.
+6. FALLBACK AND NAMES. Addendum Modules D-E apply. "PMPL-1.0-or-later" is
+   not an SPDX-registered identifier; use the LicenseRef above until/unless
+   SPDX accepts a short identifier.

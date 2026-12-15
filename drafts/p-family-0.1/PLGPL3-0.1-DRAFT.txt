@@ -1,0 +1,22 @@
+DRAFT 0.1 — FOR DISCUSSION ONLY — NOT LEGAL ADVICE — DO NOT APPLY TO A RELEASE
+================================================================================
+
+PALIMPSEST-LGPL3 (PLGPL3) — DRAFT 0.1
+Base licence: GNU Lesser General Public License v3.0 or later (GPL-3.0 plus LGPL additional permissions) (SPDX: LGPL-3.0-or-later)
+Interim identifier: LicenseRef-Palimpsest-LGPL-3.0-or-later-0.1-draft
+This draft incorporates the complete base text by reference and the
+Palimpsest Common Addendum 0.1. An adopted final version must bundle both
+texts in full.
+
+1. GRANT. Subject to the base licence and the binding modules below, the
+   rights holder offers the material under this composite draft licence.
+2. BINDING MODULES. Module A binds only as reasonable specified legal/attribution notices and origin-misrepresentation terms permitted by GPL section 7(b)-(c) as incorporated by LGPL-3.0. Modules B and C are guidance/removable as further restrictions.
+3. COMBINATION. LGPL combined-work, relinking, and installation-information rules are unchanged. Palimpsest terms do not convert an application that merely uses the library into Palimpsest-licensed material.
+4. FALLBACK. Addendum Module E applies. If a Palimpsest term fails, the
+   base licence governs that point and the recipient's base rights are not
+   reduced.
+5. NAMES. This licence is not endorsed by the base licence's steward.
+   Base names are used only to identify the incorporated text.
+6. NO ADOPTION YET. Do not apply this draft to a release. Adoption requires
+   a final version number, bundled base text, legal review, and an explicit
+   decision recorded by the rights holder/steward.

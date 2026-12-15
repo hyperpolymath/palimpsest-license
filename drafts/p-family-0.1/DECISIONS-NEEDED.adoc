@@ -1,0 +1,16 @@
+= Decisions Needed Before Any P-Family Adoption
+
+. Naming: PApache vs PAPL; PGPL3/PLGPL3 version suffixes; P-Document name.
+. Module B: keep commercial acknowledgement + automated-use notice binding
+  for permissive/MPL/document variants, accepting non-OSI status, or demote
+  to guidance for closer base compatibility?
+. PMPL: publish errata only, or adopt corrected text as PMPL-1.1/2.0?
+  What happens to projects already claiming PMPL-1.0-or-later?
+. PBSD base: BSD-3-Clause only, or also BSD-2-Clause?
+. P-Document: share-alike or attribution-only? Commercial use? Database and
+  text-and-data-mining rights? Moral-rights wording by jurisdiction?
+. Governance: who is the steward legally, and can it issue binding versions?
+. Legal review: UK/EU/US review of section 7 mapping, MPL secondary
+  licences, consumer/contract formation for Module B, and trademark names.
+. Tooling: update Hypatia/REUSE handling so LicenseRef P-family texts in
+  `LICENSES/` validate without pretending they are SPDX-listed.

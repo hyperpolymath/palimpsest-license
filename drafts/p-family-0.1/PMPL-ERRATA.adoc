@@ -1,0 +1,26 @@
+= PMPL Errata Found While Drafting the P-Family
+
+WARNING: Draft analysis, not legal advice. Published PMPL-1.0 material is
+not retrospectively rewritten by this note.
+
+. `v1.0/LICENSE.txt` repeatedly says `PMPL-1.0-or-later` where the base
+  Mozilla Public License 2.0 (`MPL-2.0`) is meant, including the base-licence,
+  obligations, compatibility, and secondary-licence sections. This makes the
+  incorporation and compatibility clauses circular/ambiguous.
+. `PMPL-1.0-or-later` is used as an SPDX identifier although it is not on the
+  SPDX License List. Interim REUSE/SPDX practice should use a `LicenseRef-…`
+  identifier with the licence text in `LICENSES/`.
+. Compatibility material overstates certainty: MPL secondary-licence
+  combination does not by itself prove that added ethical/documentation
+  conditions are compatible with GPL/AGPL, nor that AGPL combination is
+  available "under PMPL". The corrected draft therefore makes Module B/C
+  non-blocking on a secondary-licence election and adds fallback.
+. "Emotional Lineage" as an unbounded enforceable duty is vague. The common
+  addendum narrows the binding duty to preserving Lineage Notices actually
+  supplied and not falsely claiming lineage/endorsement.
+. Commercial acknowledgement and public AI-use documentation are conditions
+  beyond MPL's own terms. They may be offered by a rights holder as a
+  distinct composite, but the result should not be called MPL-2.0 or assumed
+  OSI-approved.
+. Recommended path: keep v1.0 frozen, publish an errata/clarification, and
+  adopt any corrected text only as a new version after legal review.
