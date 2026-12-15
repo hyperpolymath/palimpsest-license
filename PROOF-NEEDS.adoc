@@ -235,7 +235,19 @@ reproduced exactly.
 |WL-6
 |The provenance dashboard displays levels
 |`OPEN`
-|The dashboard is not in this repository.
+|The dashboard is not in this repository. Its data model is §7:
+warranted (`warrant`/`epi`) distinguished from `sound`, support named
+per §7.7 (#162); displaying it remains the dashboard's obligation.
+
+|WL-11
+|Retracting a source retracts exactly the records whose every support
+set names a retracted source (§7.7)
+|`TESTED`
+|`scripts/check-warrant-records.sh` §5 on
+`tests/warrant/retraction.json`: retracting `key:K1` retracts only
+`sig-k1-only`; both keys also retract `sig-k1-or-k2`; the `epi`
+consent record survives. Bounds: that fixture. Records without
+`support` are dependence-unknown, not surviving.
 
 |WL-8
 |An unchecked signature is not a token for signed-by (§7.3 rule 7)

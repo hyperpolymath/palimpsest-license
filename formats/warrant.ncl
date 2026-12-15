@@ -143,7 +143,42 @@ let Source = {
 }
 in
 
+# §7.7: dependence. `support` is a list of alternative support sets; each
+# set names the sources (evidence refs or other record ids) that together
+# suffice for this record. A record is retracted by a set of retracted
+# sources iff every support set contains at least one of them: exactly the
+# records with no surviving support, no more and no fewer.
+let check_support = fun r =>
+  if !(std.record.has_field "support" r) then
+    'Ok
+  else if r.support == [] then
+    fail "rule 8: support, when present, names at least one support set"
+  else if std.array.any (fun s => s == []) r.support then
+    fail "rule 8: a support set is never empty; empty support would survive every retraction"
+  else if std.array.any (fun s => std.array.length s != std.array.length (std.array.dedup s)) r.support then
+    fail "rule 8: a support set names each source once"
+  else if r.level == "warrant" then
+    fail "rule 8: a record at warrant holds no token and names no support"
+  else
+    'Ok
+in
+
+# §7.7: ids of records retracted by `retracted_sources`. Records without
+# support are not retracted by this rule: their dependence is unnamed, so a
+# dashboard must show them as dependence-unknown, never as surviving.
+let retracted = fun records retracted_sources =>
+  std.array.map (fun r => r.id)
+    (std.array.filter
+      (fun r =>
+        std.record.has_field "support" r
+        && std.array.all
+          (fun s => std.array.any (fun x => member x retracted_sources) s)
+          r.support)
+      records)
+in
+
 let Shape = {
+  id | String | optional,
   artefact | String,
   claim | {
     kind | String,
@@ -154,6 +189,7 @@ let Shape = {
   level | String,
   evidence | Array Evidence,
   sound_by | Nullable SoundBy,
+  support | Array (Array String) | optional,
   source | Source | optional,
 }
 in
@@ -164,7 +200,11 @@ let Rules = std.contract.from_validator (fun r =>
     claim
   else
     let ev = check_evidence r.claim.kind r.evidence in
-    if ev != 'Ok then ev else check_level r
+    if ev != 'Ok then
+      ev
+    else
+      let lv = check_level r in
+      if lv != 'Ok then lv else check_support r
 )
 in
 
@@ -175,4 +215,5 @@ in
   rules = rule_table,
   levels = level_names,
   standpoints = standpoint_names,
+  retracted = retracted,
 }

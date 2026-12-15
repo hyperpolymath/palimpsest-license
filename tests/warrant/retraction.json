@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sig-k1-only",
+    "artefact": "poem.txt",
+    "claim": {"kind": "signed-by", "standpoint": "verifier", "subject": "ed25519:K1", "statement": "K1 signed poem.txt"},
+    "level": "sound",
+    "evidence": [{"kind": "signature", "ref": "poem.txt.sig"}],
+    "sound_by": {"rule": "signature-verify", "assumption": "EUF-CMA security of the signature algorithm named in each signature"},
+    "support": [["key:K1"]]
+  },
+  {
+    "id": "sig-k1-or-k2",
+    "artefact": "poem.txt",
+    "claim": {"kind": "signed-by", "standpoint": "verifier", "subject": "ed25519:K1", "statement": "K1 or K2 signed poem.txt"},
+    "level": "sound",
+    "evidence": [{"kind": "signature", "ref": "poem.txt.sig"}, {"kind": "signature", "ref": "poem.txt.sig2"}],
+    "sound_by": {"rule": "signature-verify", "assumption": "EUF-CMA security of the signature algorithm named in each signature"},
+    "support": [["key:K1"], ["key:K2"]]
+  },
+  {
+    "id": "consent-epi",
+    "artefact": "poem.txt",
+    "claim": {"kind": "consented-for-training", "standpoint": "licensor", "subject": "poem.txt", "statement": "consent to train on poem.txt was given"},
+    "level": "epi",
+    "evidence": [{"kind": "licence-header", "ref": "poem.txt:1"}],
+    "sound_by": null,
+    "support": [["poem.txt:1"]]
+  }
+]

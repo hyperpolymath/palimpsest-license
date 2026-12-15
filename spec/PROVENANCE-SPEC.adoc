@@ -227,6 +227,8 @@ Records conform to the Nickel contract `formats/warrant.ncl`
 * `level`: `warrant`, `epi` or `sound`
 * `evidence`: the tokens held, each with a `kind` and a `ref`
 * `sound_by`: `{rule, assumption}` at `sound`, otherwise `null`
+* `id` (optional): stable name other records and dashboards cite
+* `support` (optional): alternative support sets (§7.7)
 * `source` (optional): `file`, `line` and `field` of the metadata a record
   was read from
 
@@ -271,6 +273,44 @@ claim:
 metadata block under `examples/` that declares a licence has records, and
 that each fixture under `tests/warrant/reject/` is refused for the rule it
 names.
+
+=== 7.7 Dependence and retraction
+
+A dashboard built on §7.3 distinguishes warranted (`warrant`/`epi`) from
+sound claims; it must also name what each verdict rests on, so that
+retracting a source retracts exactly the verdicts resting on it — no
+more (a verdict with surviving support stands) and no fewer (a verdict
+whose every support is gone falls). This is the dependence half of
+residual-evidence (`survives-retraction`), stated as data:
+
+* `support` is a list of alternative support sets. Each set names
+  sources — evidence `ref`s or other records' `id`s — that together
+  suffice for the record. Alternatives are separate sets: a record
+  supported by either of two signatures has two one-element sets, not
+  one two-element set.
+* A record is *retracted* by a set of retracted sources iff every one
+  of its support sets contains at least one retracted source. That is
+  the exactness condition: it falls iff no support set survives whole.
+* Rule 8: `support`, when present, is non-empty, no set is empty (empty
+  support would survive every retraction), each set names a source
+  once, and a `warrant`-level record names no support (it holds no
+  token). `formats/warrant.ncl` enforces this and exports `retracted`,
+  computing the retracted record ids from a record array and a
+  retracted-source list.
+* A record without `support` has unnamed dependence. A dashboard MUST
+  show it as dependence-unknown on a retraction, never as surviving:
+  absence of a named support is not evidence of independence.
+* Transitive dependence is by naming the depended-on record's `id` in a
+  support set; retracting that record's sources first yields its id for
+  the next round. A revoked key (§7.5) is a retracted source named by
+  the key subject.
+
+Worked check (`tests/warrant/retraction.json`, run by
+`scripts/check-warrant-records.sh`): retracting `key:K1` retracts the
+record supported only by `key:K1`, and not the record with alternative
+support `key:K2`, nor the `epi` consent record supported by a licence
+header. Retracting both keys retracts both signature records and still
+not the consent record.
 
 == 8. Future Extensions
 
