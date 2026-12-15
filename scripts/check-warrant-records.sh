@@ -163,8 +163,8 @@ done
 retract() {
   "$nickel" export --format raw <<<"let W = import \"$PWD/$contract\" in std.string.join \",\" (W.retracted ((import \"$PWD/tests/warrant/retraction.json\") | W.Records) $1)"
 }
-one="$(retract '[\"key:K1\"]')"
-both="$(retract '[\"key:K1\", \"key:K2\"]')"
+one="$(retract '["key:K1"]')"
+both="$(retract '["key:K1", "key:K2"]')"
 if [[ "$one" != "sig-k1-only" || "$both" != "sig-k1-only,sig-k1-or-k2" ]]; then
   echo "ERROR: retraction not exact: K1 -> [$one], K1+K2 -> [$both]" >&2
   exit 1

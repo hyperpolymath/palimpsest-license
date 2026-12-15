@@ -291,10 +291,10 @@ residual-evidence (`survives-retraction`), stated as data:
 * A record is *retracted* by a set of retracted sources iff every one
   of its support sets contains at least one retracted source. That is
   the exactness condition: it falls iff no support set survives whole.
-* Rule 8: `support`, when present, is non-empty, no set is empty (empty
-  support would survive every retraction), each set names a source
-  once, and a `warrant`-level record names no support (it holds no
-  token). `formats/warrant.ncl` enforces this and exports `retracted`,
+* Rule 8: `support`, when present, requires the record's `id` (the name
+  retraction returns), is non-empty, no set is empty (empty support
+  would survive every retraction), each set names a source once, and a
+  `warrant`-level record names no support (it holds no token). `formats/warrant.ncl` enforces this and exports `retracted`,
   computing the retracted record ids from a record array and a
   retracted-source list.
 * A record without `support` has unnamed dependence. A dashboard MUST

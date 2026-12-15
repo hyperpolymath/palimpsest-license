@@ -151,6 +151,8 @@ in
 let check_support = fun r =>
   if !(std.record.has_field "support" r) then
     'Ok
+  else if !(std.record.has_field "id" r) then
+    fail "rule 8: a record naming support must name its id"
   else if r.support == [] then
     fail "rule 8: support, when present, names at least one support set"
   else if std.array.any (fun s => s == []) r.support then
