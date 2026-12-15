@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: PMPL-1.0-or-later
 = Palimpsest P-Family Compatibility / Enforceability Matrix (Draft)
 
 WARNING: Draft analysis, not legal advice. "Compatible" below means the

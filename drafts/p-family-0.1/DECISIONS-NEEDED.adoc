@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: PMPL-1.0-or-later
 = Decisions Needed Before Any P-Family Adoption
 
 . Naming: PApache vs PAPL; PGPL3/PLGPL3 version suffixes; P-Document name.
