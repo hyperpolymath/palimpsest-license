@@ -168,7 +168,7 @@ in
 # §7.7: ids of records retracted by `retracted_sources`. Records without
 # support are not retracted by this rule: their dependence is unnamed, so a
 # dashboard must show them as dependence-unknown, never as surviving.
-let retracted = fun records retracted_sources =>
+let retracted_records = fun records retracted_sources =>
   std.array.map (fun r => r.id)
     (std.array.filter
       (fun r =>
@@ -217,5 +217,5 @@ in
   rules = rule_table,
   levels = level_names,
   standpoints = standpoint_names,
-  retracted = retracted,
+  retracted = retracted_records,
 }
