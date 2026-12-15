@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: PMPL-1.0-or-later
 = PMPL Errata Found While Drafting the P-Family
 
 WARNING: Draft analysis, not legal advice. Published PMPL-1.0 material is
