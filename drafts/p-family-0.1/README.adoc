@@ -1,0 +1,45 @@
+= Palimpsest P-Family Drafts 0.1
+:toc:
+
+WARNING: Drafts for discussion only. Not legal advice, not OSI/FSF approved,
+not SPDX-registered, and not to be applied to a release without qualified
+legal review and Jonathan's explicit adoption decision.
+
+== What this is
+
+A common Palimpsest Addendum plus draft composites for the major bases:
+PMPL (corrected draft), PApache, PMIT, PBSD, PAGPL, PGPL3, PLGPL3, and a
+standalone P-Document licence that does not incorporate Creative Commons terms.
+
+The central design choice is honesty about enforceability. The Addendum is
+split into a narrow binding core (attribution, provenance-notice preservation,
+no false lineage/endorsement), conditional notice modules, and non-binding
+ethical guidance. Copyleft bases — especially GPL/LGPL/AGPL-3.0 section 7 —
+do not permit every ethical condition to be imposed as a further restriction;
+those drafts say so expressly and provide structured fallback to the base.
+
+== Files
+
+* `COMMON-ADDENDUM.txt` — shared definitions and modules A–E.
+* `PMPL-CORRECTED-DRAFT.txt`, `PMPL-ERRATA.adoc` — corrected PMPL draft;
+  published v1.0 text is not rewritten retrospectively.
+* `PApache-0.1-DRAFT.txt`, `PMIT-0.1-DRAFT.txt`, `PBSD-0.1-DRAFT.txt`
+* `PAGPL-0.1-DRAFT.txt`, `PGPL3-0.1-DRAFT.txt`, `PLGPL3-0.1-DRAFT.txt`
+* `P-DOCUMENT-0.1-DRAFT.txt` — standalone document licence (not CC).
+* `COMPATIBILITY-MATRIX.adoc` — enforceability/combination matrix.
+* `SPDX-AND-REUSE.adoc` — interim `LicenseRef-…` identifiers.
+* `DECISIONS-NEEDED.adoc` — open choices before any adoption.
+
+== Rules for every draft
+
+. A P-variant is a distinct composite licence. It must not be described as
+  the base licence, and it does not make upstream base-licensed code subject
+  to Palimpsest terms.
+. Only a rights holder (or someone with sublicensing authority covering the
+  added terms) may apply a P-variant to particular material.
+. A final adopted version must bundle the complete base-licence text; these
+  drafts incorporate it by reference to keep review readable.
+. Private use triggers no Palimpsest documentation duty in these drafts.
+. If a Palimpsest term conflicts with the base or is held unenforceable, the
+  structured fallback in the Addendum applies; base rights are never reduced
+  by the fallback.

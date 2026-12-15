@@ -1,0 +1,22 @@
+DRAFT 0.1 — FOR DISCUSSION ONLY — NOT LEGAL ADVICE — DO NOT APPLY TO A RELEASE
+================================================================================
+
+PALIMPSEST-AGPL (PAGPL) — DRAFT 0.1
+Base licence: GNU Affero General Public License v3.0 or later (SPDX: AGPL-3.0-or-later)
+Interim identifier: LicenseRef-Palimpsest-AGPL-3.0-or-later-0.1-draft
+This draft incorporates the complete base text by reference and the
+Palimpsest Common Addendum 0.1. An adopted final version must bundle both
+texts in full.
+
+1. GRANT. Subject to the base licence and the binding modules below, the
+   rights holder offers the material under this composite draft licence.
+2. BINDING MODULES. Module A binds only as reasonable specified legal/attribution notices and origin-misrepresentation terms permitted by AGPL section 7(b)-(c). Modules B and C are guidance; to the extent either is a further restriction under section 7, a recipient may remove it.
+3. COMBINATION. AGPL section 13 network source duties are unchanged. PAGPL must not be represented as AGPL, FSF-approved, or as imposing ethical-use conditions on combined AGPL works beyond section 7.
+4. FALLBACK. Addendum Module E applies. If a Palimpsest term fails, the
+   base licence governs that point and the recipient's base rights are not
+   reduced.
+5. NAMES. This licence is not endorsed by the base licence's steward.
+   Base names are used only to identify the incorporated text.
+6. NO ADOPTION YET. Do not apply this draft to a release. Adoption requires
+   a final version number, bundled base text, legal review, and an explicit
+   decision recorded by the rights holder/steward.

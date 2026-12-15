@@ -1,0 +1,34 @@
+= Palimpsest P-Family Compatibility / Enforceability Matrix (Draft)
+
+WARNING: Draft analysis, not legal advice. "Compatible" below means the
+draft is constructed to avoid contradicting the base; it is not a court,
+OSI, FSF, Mozilla, Apache, or SPDX determination.
+
+[cols="1,1,2,2,1",options="header"]
+|===
+| Variant | Base | Binding Palimpsest layer | Main risk / limit | Interim ID
+| PMPL corrected | MPL-2.0 | A + B on PMPL files; C guidance | Distinct composite; secondary-licence election must not be blocked by B/C | `LicenseRef-Palimpsest-MPL-2.0-0.1-draft`
+| PApache | Apache-2.0 | A + B for holder material/modifications; C guidance | Not Apache-2.0; upstream Apache portions stay Apache | `LicenseRef-Palimpsest-Apache-0.1-draft`
+| PMIT | MIT | A + B; C guidance | Not MIT; likely not OSI-approved with B | `LicenseRef-Palimpsest-MIT-0.1-draft`
+| PBSD | BSD-3-Clause | A + B; C guidance | Not BSD; BSD-2 needs separate draft | `LicenseRef-Palimpsest-BSD-3-Clause-0.1-draft`
+| PAGPL | AGPL-3.0-or-later | A only within s.7(b)-(c); B/C guidance | B/C removable further restrictions; s.13 unchanged | `LicenseRef-Palimpsest-AGPL-3.0-or-later-0.1-draft`
+| PGPL3 | GPL-3.0-or-later | A only within s.7(b)-(c); B/C guidance | No network duty can be added; B/C removable | `LicenseRef-Palimpsest-GPL-3.0-or-later-0.1-draft`
+| PLGPL3 | LGPL-3.0-or-later | A only within s.7(b)-(c); B/C guidance | Library/combined-work rules unchanged | `LicenseRef-Palimpsest-LGPL-3.0-or-later-0.1-draft`
+| P-Document | none (standalone) | Attribution/lineage + share-alike adaptations + corpus notice | New licence; moral/database/TDM decisions open; not CC | `LicenseRef-Palimpsest-Document-0.1-draft`
+|===
+
+== Combination notes
+
+* Permissive upstream code (MIT/BSD/Apache) can sit beside P-variant files;
+  each file keeps its licence. Relabelling upstream code as a P-variant does
+  not withdraw the upstream offer.
+* GPL/LGPL/AGPL upstream code cannot be made subject to binding Module B/C
+  by combination. At most, specified reasonable attribution/legal notices
+  under section 7(b) and origin terms under 7(c) can be required.
+* MPL secondary-licence combination is preserved in the corrected PMPL draft
+  only by making B/C non-blocking on election; otherwise compatibility with
+  GPL-family licences should not be claimed.
+* P-Document share-alike is for adaptations of documents. It is not drafted
+  for software and should not be used as a code licence.
+* No variant should be described as OSI-approved, FSF-libre, or SPDX-listed
+  unless and until the relevant body actually lists it.
