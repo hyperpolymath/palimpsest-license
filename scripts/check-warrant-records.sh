@@ -151,9 +151,25 @@ for file in "${rejects[@]}"; do
   fi
   if ! grep -qF -- "$(<"$expect")" "$log"; then
     cat "$log"
+    echo "::error::reject $name: $(tr '\n' ' ' <"$log" | cut -c1-800)"
     echo "ERROR: $name was refused, but not with: $(<"$expect")" >&2
     exit 1
   fi
   echo "PASS: rejected $name ($(<"$expect"))"
 done
+# 5. Retraction exactness (§7.7): retracting key:K1 retracts only the
+#    record whose every support set names it; retracting both keys also
+#    retracts the alternative-support record; the epi consent record,
+#    supported by a licence header, survives both.
+retract() {
+  "$nickel" export --format raw <<<"let W = import \"$PWD/$contract\" in std.string.join \",\" (W.retracted ((import \"$PWD/tests/warrant/retraction.json\") | W.Records) $1)"
+}
+one="$(retract '["key:K1"]' 2>&1)" || { echo "::error::retract K1: $(echo "$one" | tr '\n' ' ' | cut -c1-800)"; exit 1; }
+both="$(retract '["key:K1", "key:K2"]' 2>&1)" || { echo "::error::retract K1+K2: $(echo "$both" | tr '\n' ' ' | cut -c1-800)"; exit 1; }
+if [[ "$one" != "sig-k1-only" || "$both" != "sig-k1-only,sig-k1-or-k2" ]]; then
+  echo "ERROR: retraction not exact: K1 -> [$one], K1+K2 -> [$both]" >&2
+  exit 1
+fi
+echo "PASS: retraction exact (K1 -> $one; K1+K2 -> $both; consent-epi survives)"
+
 echo "PASS: warrant records, spec example, coverage and all ${#rejects[@]} expected rejections"
