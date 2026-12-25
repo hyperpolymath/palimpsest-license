@@ -1,0 +1,1 @@
+[{"id":"x","artefact":"a.txt","claim":{"kind":"licensed-under","standpoint":"licensor","subject":"a.txt","statement":"s"},"level":"epi","evidence":[{"kind":"spdx-header","ref":"a.txt:1"}],"sound_by":null,"support":[[]]}]
